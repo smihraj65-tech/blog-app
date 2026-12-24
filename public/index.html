@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Blog Post</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="form-card">
+      <h2>Create a New Blog Post</h2>
+      <form id="blogForm">
+        <label for="title">Blog Title:</label>
+        <input type="text" id="title" required />
+
+        <label for="author">Blog Author:</label>
+        <input type="text" id="author" required />
+
+        <label for="content">Blog Content:</label>
+        <textarea id="content" rows="5" required></textarea>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+      <p id="statusMsg" class="status-msg"></p>
+    </div>
+
+    <div id="blogsList" class="blogs-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
